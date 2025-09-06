@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Market Data</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Top 10 Cryptocurrencies</h1>
+
+  <!-- Search -->
+  <input type="text" id="searchInput" placeholder="Search by name or symbol">
+  <button id="searchBtn">Search</button>
+
+  <!-- Sort -->
+  <button id="sortMarketCap">Sort by Market Cap</button>
+  <button id="sortChange">Sort by % Change</button>
+
+  <!-- Table -->
+  <table id="cryptoTable">
+    <thead>
+      <tr>
+        <th>Image</th>
+        <th>Name</th>
+        <th>Symbol</th>
+        <th>Current Price (USD)</th>
+        <th>Total Volume</th>
+        <th>Market Cap</th>
+        <th>24h % Change</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Data will be inserted here -->
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
